@@ -1926,7 +1926,7 @@
         MoleculeModel(
             nameBn = "অ্যামোনিয়া (Ammonia)",
             queryNameEn = "ammonia",
-            queryNameEn.let { "NH₃" },
+            formula = "NH₃",
             geometryBn = "ত্রিকোণাকার পিরামিডীয় (Trigonal Pyramidal)",
             bondAngle = "107°",
             molarMass = "17.031 g/mol",
